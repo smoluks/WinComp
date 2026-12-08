@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "dotnet build WinComp.slnx --nologo",
+        "cwd": "${workspaceFolder}",
+        "timeout": 120
+      }
+    ]
+  }
+}
