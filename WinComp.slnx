@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="WinComp.csproj" />
+  <Project Path="TestProject/TestProject.csproj" Id="1da3ccc9-0084-4151-b99d-0cfe382f1e0a" />
+  <Project Path="WinComp/WinComp.csproj" />
 </Solution>
